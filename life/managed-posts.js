@@ -86,6 +86,7 @@ window.LIFE_MANAGED_POSTS = [
     "issueNumber": 4,
     "date": "2026-11-03",
     "displayDate": "2026.11.03",
+    "location": "中国 · 北京 · 上地元中心",
     "text": [
       "小鼠给我做的爱心便当！💞"
     ],
@@ -264,6 +265,7 @@ window.LIFE_MANAGED_POSTS = [
     "issueNumber": 2,
     "date": "2026-07-09",
     "displayDate": "2026.07.09",
+    "location": "韩国 · 首尔",
     "text": [
       "Seoul Diary"
     ],
