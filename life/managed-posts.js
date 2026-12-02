@@ -8,7 +8,7 @@ window.LIFE_MANAGED_POSTS = [
     "issueNumber": 10,
     "date": "2026-11-29",
     "displayDate": "2026.11.29",
-    "location": "秦皇岛市",
+    "location": "中国 · 秦皇岛市",
     "text": [
       "海边咖啡"
     ],
@@ -101,7 +101,7 @@ window.LIFE_MANAGED_POSTS = [
     "issueNumber": 9,
     "date": "2026-10-06",
     "displayDate": "2026.10.06",
-    "location": "南京市 · 红山森林动物园",
+    "location": "中国 · 南京市 · 红山森林动物园",
     "text": [
       "红山动物园太好逛了有人懂吗"
     ],
@@ -149,7 +149,7 @@ window.LIFE_MANAGED_POSTS = [
     "issueNumber": 8,
     "date": "2026-10-03",
     "displayDate": "2026.10.03",
-    "location": "杭州市 · 西湖",
+    "location": "中国 · 杭州市 · 西湖",
     "text": [
       "雨中西湖"
     ],
@@ -197,7 +197,7 @@ window.LIFE_MANAGED_POSTS = [
     "issueNumber": 7,
     "date": "2026-08-09",
     "displayDate": "2026.08.09",
-    "location": "乌兰察布市 · 草原阿那亚",
+    "location": "中国 · 乌兰察布市 · 草原阿那亚",
     "text": [
       "只识弯弓射大雕"
     ],
