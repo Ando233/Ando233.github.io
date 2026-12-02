@@ -982,6 +982,14 @@ footer p:last-child {
   font-variant-numeric: tabular-nums;
 }
 
+.life-entry-location {
+  font-family: var(--sans);
+  line-height: 1.45;
+  text-transform: none;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
 .life-entry-copy {
   margin-bottom: 10px;
 }
@@ -1049,6 +1057,8 @@ footer p:last-child {
 
   .life-entry-meta {
     flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
     gap: 10px;
   }
 

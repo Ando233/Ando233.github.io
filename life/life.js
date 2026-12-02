@@ -78,6 +78,7 @@ const renderLife = () => {
     const time = makeElement("time", "", post.displayDate || post.date || "");
     if (post.date) time.dateTime = post.date;
     meta.append(time);
+    if (post.location) meta.append(makeElement("span", "life-entry-location", post.location));
     if (post.label) meta.append(makeElement("span", "", post.label));
 
     const body = makeElement("div", "life-entry-body");

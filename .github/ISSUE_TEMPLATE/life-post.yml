@@ -17,6 +17,14 @@ body:
     validations:
       required: true
 
+  - type: input
+    id: location
+    attributes:
+      label: 地点
+      placeholder: 南京市 · 红山森林动物园
+    validations:
+      required: false
+
   - type: textarea
     id: text
     attributes:

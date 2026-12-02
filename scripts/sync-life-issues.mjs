@@ -174,6 +174,7 @@ const readImage = async (url, issueNumber) => {
 const buildPost = async (issue) => {
   const issueNumber = Number(issue.number);
   const date = parseDate(section(issue.body || "", "日期"), issueNumber);
+  const location = parseParagraphs(section(issue.body || "", "地点")).join(" ");
   const text = parseParagraphs(section(issue.body || "", "文字"));
   const imageSection = section(issue.body || "", "图片");
   let images = [];
@@ -226,6 +227,7 @@ const buildPost = async (issue) => {
     issueNumber,
     date,
     displayDate: date.replaceAll("-", "."),
+    ...(location ? { location } : {}),
     text,
     images: postImages
   };
