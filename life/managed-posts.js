@@ -8,7 +8,7 @@ window.LIFE_MANAGED_POSTS = [
     "issueNumber": 10,
     "date": "2026-11-29",
     "displayDate": "2026.11.29",
-    "location": "中国 · 秦皇岛市",
+    "location": "中国 · 秦皇岛市 · 墨雅咖啡",
     "text": [
       "海边咖啡"
     ],
