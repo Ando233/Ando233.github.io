@@ -1041,7 +1041,7 @@ footer p:last-child {
     gap: 10px;
   }
 
-  .life-gallery:not([data-count="1"]) {
+  .life-gallery:not([data-count="1"]):not([data-count="9"]) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
