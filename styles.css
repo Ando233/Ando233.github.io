@@ -1,4 +1,12 @@
 @font-face {
+  font-family: "Allura";
+  src: url("./assets/fonts/allura-life.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
   font-family: Lato;
   src: url("./assets/fonts/lato-regular.woff2") format("woff2");
   font-style: normal;
@@ -841,8 +849,7 @@ footer p:last-child {
   border-bottom: 1px solid var(--line);
 }
 
-.notes-hero h1,
-.life-hero h1 {
+.notes-hero h1 {
   margin: 0;
   font-family: var(--sans);
   font-size: var(--type-page);
@@ -851,8 +858,7 @@ footer p:last-child {
   line-height: 1.15;
 }
 
-.notes-hero-intro,
-.life-hero-intro {
+.notes-hero-intro {
   max-width: 480px;
   margin: 0;
   color: var(--muted);
@@ -947,8 +953,13 @@ footer p:last-child {
   padding-bottom: 24px;
 }
 
-.life-hero-intro {
-  margin-top: 8px;
+.life-hero h1 {
+  margin: 0;
+  font-family: "Allura", "Snell Roundhand", cursive;
+  font-size: clamp(4.25rem, 8vw, 6rem);
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.12;
 }
 
 .life-stream,
