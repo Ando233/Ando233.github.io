@@ -63,6 +63,10 @@ window.LIFE_MANAGED_POSTS = [
       {
         "src": "../assets/life/managed/issue-5/image-01.webp",
         "alt": "坐在窗边看晚霞的虎斑猫"
+      },
+      {
+        "src": "../assets/life/managed/issue-5/image-02.webp",
+        "alt": "枕着粉色靠枕睡觉的爵士"
       }
     ]
   },
